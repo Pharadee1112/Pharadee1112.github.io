@@ -96,3 +96,5 @@ Rust รับหน้าที่ให้คะแนนและเลือ
 ## ลองใช้เอง
 
 โปรเจกต์อยู่ที่ [github.com/Pharadee1112/Openpair](https://github.com/Pharadee1112/Openpair) ถ้าเจอบั๊กหรือมีไอเดียปรับกฎการให้คะแนน เปิด issue ไว้ได้เลย
+
+อ่านฉบับภาษาอังกฤษได้ที่ [dev.to](https://dev.to/pharadee1112/building-an-ai-router-in-rust-and-python-that-picks-a-model-by-question-difficulty-4c61)
