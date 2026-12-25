@@ -1,5 +1,10 @@
 title: บล็อกของแก้ม
 description: บันทึกโปรเจกต์ที่สร้างเอง และเรื่องเทคที่ได้เรียนรู้
+url: https://pharadee1112.github.io
 lang: th
 timezone: Asia/Bangkok
 theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
